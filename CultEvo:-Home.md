@@ -1,4 +1,4 @@
-Welcome to the CultEvo wiki!
+# Welcome to the CultEvo wiki!
 
 This project is created in terms of a group project of the course "Python Intro WS15/16" at the Eberhard Karls University Tübingen. It is created by Alla Münch, Andreas Daul and Holger Muth-Hellebrandt.
 
